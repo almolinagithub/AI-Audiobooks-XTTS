@@ -1,0 +1,19 @@
+cat > .gitignore <<'EOF'
+xtts-env/
+__pycache__/
+*.pyc
+.DS_Store
+
+input/
+projects/
+merged/
+translated_chunks/
+xtts_chunks/
+output/
+
+*.wav
+*.mp3
+*.m4b
+*.epub
+*.txt
+EOF
